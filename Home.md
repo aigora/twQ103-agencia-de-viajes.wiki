@@ -25,5 +25,5 @@ Respecto al código empleado en el programa ;
 Se ha empleado varias estructuras para simplificar el código tanto para los datos del usuario como para la información sobre el vuelo .
 Nos hemos hecho con un banner para dar la bienvenida al usuario , también cambiándole de color a nuestra pagina de nuestra consola. 
 Mientras condiciones do-while con respecto a la contraseña , si no verifica la contraseña puesta al registrarse , no se podrá acceder al programa .
-También mediante slect-case en los menú  te da la opción de elegir  la opción que desees . Y dentro de la opción se tendrá código desarrollado.
+También mediante switch-case en los menú  te da la opción de elegir  la opción que desees . Y dentro de la opción se tendrá código desarrollado.
 Y en cuanto al uso de ficheros , vendrá dado desde el read donde todos los datos que vaya poniendo el usuario se almacenan en un archivo txt llamado "archivo.txt"  que el usuario podrá tener.
