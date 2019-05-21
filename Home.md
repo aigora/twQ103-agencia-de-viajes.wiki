@@ -4,11 +4,13 @@ Atrápalo es una agencia low cost donde podrás encontrar oportunidades muy buen
 de lugares y sitios que quieras conocer . Atrápalo te haber un nuevo mundo de oportunidades literalmente.
 
 Los objetivos principales de nuestro proyecto se basan en :
-1.Conformidad de nuestros clientes:
-2.Te da la opción de seguridad con un registro gratis .
-3.Una vez registrado tienes opciones muy económicas de nuestros pasajes de avión.
-4.Te permite que puedas disfrutar del viaje junto a los acompañantes que tú quieras .
-5.Te da la opción de varios lugares , precios y con ofertas únicas .
+
+> Conformidad de nuestros clientes.
+> Te da la opción de seguridad con un registro gratis .
+> Una vez registrado tienes opciones muy económicas de nuestros pasajes de avión.
+> Te permite que puedas disfrutar del viaje junto a los acompañantes que tú quieras .
+> Te da la opción de varios lugares , precios y con ofertas únicas .
+
 
 Básicamente se concluye un con un registro tuyo , con una fácil selección del destino y fechas , y número de pasajeros , resumiéndote toda la información de tu viajes en un archivo .
 
